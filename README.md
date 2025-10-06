@@ -8,7 +8,7 @@ Aplicación de Tienda Online con **React (frontend)**, **NestJS (backend)** y **
 
 1. Clonar o descomprimir el proyecto
    ```bash
-   cd mi-app
+   cd app-tienda-productos
    ```
 
 2. Construir y levantar los servicios
